@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mcd-red: #DA291C;
+  --color-mcd-yellow: #FFC72C;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-stone-900 bg-white;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-mcd-yellow hover:bg-[#f0b720] text-stone-900 font-bold py-3 px-8 rounded-full transition-all duration-200 transform hover:scale-105 active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply bg-mcd-red hover:bg-[#c02418] text-white font-bold py-3 px-8 rounded-full transition-all duration-200 transform hover:scale-105 active:scale-95;
+  }
+}
